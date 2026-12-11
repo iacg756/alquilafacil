@@ -1,16 +1,13 @@
 export type Rol = 'admin' | 'invitado';
-
 export interface Perfil {
   user_id: string;
   rol: Rol;
 }
-
 export interface Usuario {
   id: string;
   email: string;
   rol: Rol;
 }
-
 export interface Inmueble {
   id: number;
   titulo: string;
@@ -22,9 +19,7 @@ export interface Inmueble {
   estado: 'Disponible' | 'Alquilado';
   descripcion: string;
 }
-
 export type InmuebleFormulario = Omit<Inmueble, 'id'>;
-
 export interface Contrato {
   id: number;
   inmueble_id: number | null;
@@ -34,7 +29,6 @@ export interface Contrato {
   monto_mensual: number;
   estado: string;
 }
-
 export interface Alquiler {
   id: number;
   inmueble_id: number | null;
@@ -43,10 +37,12 @@ export interface Alquiler {
   fecha_pago: string | null;
   estado: string;
 }
-
 export interface SesionAPI {
   access_token: string;
   refresh_token: string;
   expires_in: number;
-  user: { id: string; email: string };
+  user: {
+    id: string;
+    email: string;
+  };
 }

@@ -4,7 +4,10 @@ import { HelmetProvider } from 'react-helmet-async';
 import { AuthProvider } from './context/AuthContext';
 import App from './App';
 import './index.css';
-
-createRoot(document.getElementById('root')!).render(
-  <StrictMode><HelmetProvider><AuthProvider><App /></AuthProvider></HelmetProvider></StrictMode>
-);
+createRoot(document.getElementById('root')!).render(<StrictMode>
+  <HelmetProvider>
+    <AuthProvider>
+      <App />
+    </AuthProvider>
+  </HelmetProvider>
+</StrictMode>);
