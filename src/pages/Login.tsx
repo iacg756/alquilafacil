@@ -4,6 +4,7 @@ import { Link, Navigate, useNavigate } from 'react-router-dom';
 import SEO from '../components/SEO';
 import { useAuth } from '../context/AuthContext';
 import { mensajeError } from '../services/api';
+
 export default function Login() {
   const { usuario, cargando, entrar } = useAuth();
   const navegar = useNavigate();

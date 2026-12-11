@@ -1,6 +1,8 @@
 import { Link } from 'react-router-dom';
 import SEO from '../components/SEO';
-export default function NotFound() {
+
+export default function NotFound()
+{
   return <main className="pagina404">
     <SEO titulo="Página no encontrada" descripcion="La página solicitada no existe." privado />
     <h1>404</h1>

@@ -7,6 +7,7 @@ import InmuebleCard from '../components/InmuebleCard';
 import { listarInmuebles, mensajeError } from '../services/api';
 import type { Inmueble } from '../types';
 import fachada from '../assets/fachada.webp';
+
 export default function Inicio() {
   const [inmuebles, setInmuebles] = useState<Inmueble[]>([]);
   const [cargando, setCargando] = useState(true);

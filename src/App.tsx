@@ -5,7 +5,9 @@ import Panel from './pages/Panel';
 import NotFound from './pages/NotFound';
 import RutaProtegida from './routes/RutaProtegida';
 import './App.css';
-export default function App() {
+
+export default function App()
+{
   return (<BrowserRouter>
     <Routes>
       <Route path="/" element={<Inicio />} />

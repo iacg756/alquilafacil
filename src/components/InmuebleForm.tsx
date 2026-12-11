@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import type { FormEvent } from 'react';
 import type { Inmueble, InmuebleFormulario } from '../types';
+
 interface Props {
   inmueble?: Inmueble;
   guardando: boolean;

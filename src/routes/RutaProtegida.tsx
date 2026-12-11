@@ -2,6 +2,7 @@ import type { ReactNode } from 'react';
 import { Navigate } from 'react-router-dom';
 import type { Rol } from '../types';
 import { useAuth } from '../context/AuthContext';
+
 interface Props {
   children: ReactNode;
   rol?: Rol;
